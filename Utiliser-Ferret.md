@@ -1,6 +1,5 @@
 Ouvrir un terminal 
 
-se placer dans le dossier contenant conda 
 
 Commandes : 
 
